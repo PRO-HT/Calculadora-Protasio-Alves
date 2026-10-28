@@ -43,3 +43,7 @@ A média mínima para aprovação é 6.0.
 Projeto criado para a escola com foco em cálculos de notas e média final.
 
 - Enzo Araújo - 2025
+
+- Matheus Barbio - 2025
+
+- Matheus Toilet  - 2025
