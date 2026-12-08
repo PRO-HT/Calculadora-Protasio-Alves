@@ -1,4 +1,4 @@
-# Calculadora de Notas
+# Calculadora de NotasS
 
 Este projeto foi desenvolvido para calcular a média escolar com base em três notas, considerando os pesos definidos pela escola. A aplicação permite inserir as notas, calcular a média final e informar se o aluno foi aprovado ou reprovado.
 
